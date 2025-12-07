@@ -1,0 +1,153 @@
+2025-10-16 20:12:50,126 - DhanFullAuto - INFO - 🔍 Validating full auto configuration...
+2025-10-16 20:12:50,126 - DhanFullAuto - ERROR - ❌ Configuration validation failed:
+2025-10-16 20:12:50,126 - DhanFullAuto - ERROR -    - Selenium is required for browser automation. Install with: pip install selenium webdriver-manager
+2025-10-16 20:13:26,662 - DhanFullAuto - INFO - 🔍 Validating full auto configuration...
+2025-10-16 20:13:26,663 - DhanFullAuto - INFO - ✅ Full auto configuration validation passed
+2025-10-16 20:13:26,663 - DhanFullAuto - INFO - 🚀 Full Auto Dhan Token Manager initialized
+2025-10-16 20:13:26,663 - DhanFullAuto - INFO - 🧪 Testing full automation capabilities...
+2025-10-16 20:13:26,663 - DhanFullAuto - INFO - 🤖 Starting FULLY AUTOMATED token management...
+2025-10-16 20:13:26,816 - DhanFullAuto - INFO - ✅ Token valid until: 17/10/2025 16:13
+2025-10-16 20:13:26,819 - DhanFullAuto - INFO - ⏰ Token expires in 19.99 hours
+2025-10-16 20:13:26,819 - DhanFullAuto - INFO - ✅ Token is healthy
+2025-10-16 20:13:26,820 - DhanFullAuto - INFO - 🤖 Full auto monitoring started (every 90 minutes)
+2025-10-16 20:13:26,820 - DhanFullAuto - INFO - ✅ Full auto monitoring started
+2025-10-16 20:13:26,820 - DhanFullAuto - INFO - 🤖 Starting FULLY AUTOMATED token management...
+2025-10-16 20:13:26,820 - DhanFullAuto - INFO - 🤖 FULL AUTO Dhan Token Manager is running!
+2025-10-16 20:13:26,835 - DhanFullAuto - INFO - 🎯 Capabilities:
+2025-10-16 20:13:26,836 - DhanFullAuto - INFO -    ✅ Automatic token refresh
+2025-10-16 20:13:26,836 - DhanFullAuto - INFO -    ✅ Automatic new token generation
+2025-10-16 20:13:26,836 - DhanFullAuto - INFO -    ✅ Browser automation for OAuth
+2025-10-16 20:13:26,836 - DhanFullAuto - INFO -    ✅ Complete hands-off operation
+2025-10-16 20:13:26,836 - DhanFullAuto - INFO -    🔄 Monitoring every 90 minutes
+2025-10-16 20:13:26,836 - DhanFullAuto - INFO -    ⚡ Refreshes when 4 hours remaining
+2025-10-16 20:13:26,836 - DhanFullAuto - INFO -    Press Ctrl+C to stop
+2025-10-16 20:13:26,939 - DhanFullAuto - INFO - ✅ Token valid until: 17/10/2025 16:13
+2025-10-16 20:13:26,942 - DhanFullAuto - INFO - ⏰ Token expires in 19.99 hours
+2025-10-16 20:13:26,943 - DhanFullAuto - INFO - ✅ Token is healthy
+2025-10-16 20:13:26,943 - DhanFullAuto - INFO - ✅ Fully automated token management successful
+2025-10-16 20:13:52,948 - DhanFullAuto - INFO - 🛑 Received signal 2, shutting down...
+2025-10-16 20:13:52,956 - DhanFullAuto - ERROR - ❌ Fatal error: 'bool' object is not callable
+2025-10-16 20:14:32,830 - DhanFullAuto - INFO - 🔍 Validating full auto configuration...
+2025-10-16 20:14:32,832 - DhanFullAuto - INFO - ✅ Full auto configuration validation passed
+2025-10-16 20:14:32,832 - DhanFullAuto - INFO - 🚀 Full Auto Dhan Token Manager initialized
+2025-10-16 20:14:32,832 - DhanFullAuto - INFO - 🧪 Testing full automation capabilities...
+2025-10-16 20:14:32,832 - DhanFullAuto - INFO - 🤖 Starting FULLY AUTOMATED token management...
+2025-10-16 20:14:33,036 - DhanFullAuto - ERROR - ❌ Token validation failed: 401 - {"errorType":"Invalid_Authentication","errorCode":"DH-901","errorMessage":"Client ID or user generated access token is invalid or expired."}
+2025-10-16 20:14:33,039 - DhanFullAuto - INFO - 🤖 Generating new token via full automation...
+2025-10-16 20:14:33,039 - DhanFullAuto - INFO - 🤖 Starting FULL AUTO token generation process...
+2025-10-16 20:14:33,039 - DhanFullAuto - INFO - 📝 Step 1: Generating consent...
+2025-10-16 20:14:33,135 - DhanFullAuto - ERROR - ❌ Full auto token generation failed: Consent generation failed: 
+2025-10-16 20:14:33,135 - DhanFullAuto - ERROR - ❌ Initial full automation test failed
+2025-10-17 14:12:41,843 - DhanFullAuto - INFO - 🔍 Validating full auto configuration...
+2025-10-17 14:12:41,852 - DhanFullAuto - INFO - ✅ Full auto configuration validation passed
+2025-10-17 14:12:41,853 - DhanFullAuto - INFO - 🚀 Full Auto Dhan Token Manager initialized
+2025-10-17 14:12:41,853 - DhanFullAuto - INFO - 🧪 Testing full automation capabilities...
+2025-10-17 14:12:41,853 - DhanFullAuto - INFO - 🤖 Starting FULLY AUTOMATED token management...
+2025-10-17 14:12:43,372 - DhanFullAuto - ERROR - ❌ Token validation failed: 401 - {"errorType":"Invalid_Authentication","errorCode":"DH-901","errorMessage":"Client ID or user generated access token is invalid or expired."}
+2025-10-17 14:12:43,377 - DhanFullAuto - INFO - 🤖 Generating new token via full automation...
+2025-10-17 14:12:43,378 - DhanFullAuto - INFO - 🤖 Starting FULL AUTO token generation process...
+2025-10-17 14:12:43,378 - DhanFullAuto - INFO - 📝 Step 1: Generating consent...
+2025-10-17 14:12:44,376 - DhanFullAuto - ERROR - ❌ Full auto token generation failed: Consent generation failed: 
+2025-10-17 14:12:44,379 - DhanFullAuto - ERROR - ❌ Initial full automation test failed
+2025-10-17 14:13:58,693 - DhanFullAuto - INFO - 🔍 Validating full auto configuration...
+2025-10-17 14:13:58,694 - DhanFullAuto - INFO - ✅ Full auto configuration validation passed
+2025-10-17 14:13:58,694 - DhanFullAuto - INFO - 🚀 Full Auto Dhan Token Manager initialized
+2025-10-17 14:13:58,694 - DhanFullAuto - INFO - 🧪 Testing full automation capabilities...
+2025-10-17 14:13:58,694 - DhanFullAuto - INFO - 🤖 Starting FULLY AUTOMATED token management...
+2025-10-17 14:13:59,043 - DhanFullAuto - INFO - ✅ Token valid until: 17/10/2025 16:13
+2025-10-17 14:13:59,045 - DhanFullAuto - INFO - ⏰ Token expires in 1.98 hours
+2025-10-17 14:13:59,046 - DhanFullAuto - INFO - 🔄 Token needs refresh
+2025-10-17 14:13:59,046 - DhanFullAuto - INFO - 🔄 Attempting to refresh token...
+2025-10-17 14:13:59,381 - DhanFullAuto - ERROR - ❌ Token refresh failed: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-17 14:13:59,383 - DhanFullAuto - WARNING - ⚠️ Token refresh failed, generating new token...
+2025-10-17 14:13:59,383 - DhanFullAuto - INFO - 🤖 Generating new token via full automation...
+2025-10-17 14:13:59,383 - DhanFullAuto - INFO - 🤖 Starting FULL AUTO token generation process...
+2025-10-17 14:13:59,384 - DhanFullAuto - INFO - 📝 Step 1: Generating consent...
+2025-10-17 14:13:59,740 - DhanFullAuto - INFO - ✅ Consent generated: f6ab1584-4b32-43fc-bcbd-150884420e59
+2025-10-17 14:13:59,741 - DhanFullAuto - INFO - 🌐 Step 2: Setting up browser automation...
+2025-10-17 14:13:59,741 - DhanFullAuto - INFO - 🌐 Setting up browser for automation...
+2025-10-17 14:13:59,741 - DhanFullAuto - INFO - 👻 Running in headless mode
+2025-10-17 14:14:29,619 - DhanFullAuto - INFO - ✅ Browser setup completed
+2025-10-17 14:14:29,620 - DhanFullAuto - INFO - 🔐 Step 3: Performing automated login...
+2025-10-17 14:14:29,620 - DhanFullAuto - INFO - 🔐 Starting automated login process...
+2025-10-17 14:14:29,620 - DhanFullAuto - INFO - 🌐 Navigating to: https://auth.dhan.co/login/consentApp-login?consentAppId=f6ab1584-4b32-43fc-bcbd-150884420e59
+2025-10-17 14:14:34,049 - DhanFullAuto - INFO - 📝 Entering username...
+2025-10-17 14:15:04,247 - DhanFullAuto - ERROR - ❌ Automated login failed: Message: 
+Stacktrace:
+0   chromedriver                        0x000000010f35f2e8 chromedriver + 6107880
+1   chromedriver                        0x000000010f3569ea chromedriver + 6072810
+2   chromedriver                        0x000000010edf5156 chromedriver + 430422
+3   chromedriver                        0x000000010ee477d1 chromedriver + 767953
+4   chromedriver                        0x000000010ee47a91 chromedriver + 768657
+5   chromedriver                        0x000000010ee97f04 chromedriver + 1097476
+6   chromedriver                        0x000000010ee6dd5d chromedriver + 925021
+7   chromedriver                        0x000000010ee9521e chromedriver + 1085982
+8   chromedriver                        0x000000010ee6db03 chromedriver + 924419
+9   chromedriver                        0x000000010ee39397 chromedriver + 709527
+10  chromedriver                        0x000000010ee3a801 chromedriver + 714753
+11  chromedriver                        0x000000010f31be60 chromedriver + 5832288
+12  chromedriver                        0x000000010f3200c5 chromedriver + 5849285
+13  chromedriver                        0x000000010f2f7477 chromedriver + 5682295
+14  chromedriver                        0x000000010f320b5f chromedriver + 5851999
+15  chromedriver                        0x000000010f2e6904 chromedriver + 5613828
+16  chromedriver                        0x000000010f343b58 chromedriver + 5995352
+17  chromedriver                        0x000000010f343d1d chromedriver + 5995805
+18  chromedriver                        0x000000010f3565c1 chromedriver + 6071745
+19  libsystem_pthread.dylib             0x00007ff80cfaae05 _pthread_start + 115
+20  libsystem_pthread.dylib             0x00007ff80cfa6857 thread_start + 15
+
+2025-10-17 14:15:04,488 - DhanFullAuto - INFO - 📸 Error screenshot saved: login_error_screenshot.png
+2025-10-17 14:15:04,665 - DhanFullAuto - INFO - 🧹 Browser cleanup completed
+2025-10-17 14:15:04,669 - DhanFullAuto - ERROR - ❌ Full auto token generation failed: Failed to extract tokenId from automated login
+2025-10-17 14:15:04,669 - DhanFullAuto - ERROR - ❌ Initial full automation test failed
+2025-10-17 14:16:05,594 - DhanFullAuto - INFO - 🔍 Validating full auto configuration...
+2025-10-17 14:16:05,596 - DhanFullAuto - INFO - ✅ Full auto configuration validation passed
+2025-10-17 14:16:05,596 - DhanFullAuto - INFO - 🚀 Full Auto Dhan Token Manager initialized
+2025-10-17 14:16:05,596 - DhanFullAuto - INFO - 🧪 Testing full automation capabilities...
+2025-10-17 14:16:05,596 - DhanFullAuto - INFO - 🤖 Starting FULLY AUTOMATED token management...
+2025-10-17 14:16:05,879 - DhanFullAuto - INFO - ✅ Token valid until: 17/10/2025 16:13
+2025-10-17 14:16:05,881 - DhanFullAuto - INFO - ⏰ Token expires in 1.95 hours
+2025-10-17 14:16:05,881 - DhanFullAuto - INFO - 🔄 Token needs refresh
+2025-10-17 14:16:05,881 - DhanFullAuto - INFO - 🔄 Attempting to refresh token...
+2025-10-17 14:16:06,134 - DhanFullAuto - ERROR - ❌ Token refresh failed: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-17 14:16:06,138 - DhanFullAuto - WARNING - ⚠️ Token refresh failed, generating new token...
+2025-10-17 14:16:06,138 - DhanFullAuto - INFO - 🤖 Generating new token via full automation...
+2025-10-17 14:16:06,138 - DhanFullAuto - INFO - 🤖 Starting FULL AUTO token generation process...
+2025-10-17 14:16:06,139 - DhanFullAuto - INFO - 📝 Step 1: Generating consent...
+2025-10-17 14:16:06,909 - DhanFullAuto - INFO - ✅ Consent generated: 08f6b698-811c-4fc1-bdb0-5e9f878ca474
+2025-10-17 14:16:06,909 - DhanFullAuto - INFO - 🌐 Step 2: Setting up browser automation...
+2025-10-17 14:16:06,910 - DhanFullAuto - INFO - 🌐 Setting up browser for automation...
+2025-10-17 14:16:06,910 - DhanFullAuto - INFO - 👻 Running in headless mode
+2025-10-17 14:16:09,201 - DhanFullAuto - INFO - ✅ Browser setup completed
+2025-10-17 14:16:09,202 - DhanFullAuto - INFO - 🔐 Step 3: Performing automated login...
+2025-10-17 14:16:09,202 - DhanFullAuto - INFO - 🔐 Starting automated login process...
+2025-10-17 14:16:09,202 - DhanFullAuto - INFO - 🌐 Navigating to: https://auth.dhan.co/login/consentApp-login?consentAppId=08f6b698-811c-4fc1-bdb0-5e9f878ca474
+2025-10-17 14:16:17,018 - DhanFullAuto - INFO - 📝 Entering username...
+2025-10-17 14:16:47,210 - DhanFullAuto - ERROR - ❌ Automated login failed: Message: 
+Stacktrace:
+0   chromedriver                        0x00000001060682e8 chromedriver + 6107880
+1   chromedriver                        0x000000010605f9ea chromedriver + 6072810
+2   chromedriver                        0x0000000105afe156 chromedriver + 430422
+3   chromedriver                        0x0000000105b507d1 chromedriver + 767953
+4   chromedriver                        0x0000000105b50a91 chromedriver + 768657
+5   chromedriver                        0x0000000105ba0f04 chromedriver + 1097476
+6   chromedriver                        0x0000000105b76d5d chromedriver + 925021
+7   chromedriver                        0x0000000105b9e21e chromedriver + 1085982
+8   chromedriver                        0x0000000105b76b03 chromedriver + 924419
+9   chromedriver                        0x0000000105b42397 chromedriver + 709527
+10  chromedriver                        0x0000000105b43801 chromedriver + 714753
+11  chromedriver                        0x0000000106024e60 chromedriver + 5832288
+12  chromedriver                        0x00000001060290c5 chromedriver + 5849285
+13  chromedriver                        0x0000000106000477 chromedriver + 5682295
+14  chromedriver                        0x0000000106029b5f chromedriver + 5851999
+15  chromedriver                        0x0000000105fef904 chromedriver + 5613828
+16  chromedriver                        0x000000010604cb58 chromedriver + 5995352
+17  chromedriver                        0x000000010604cd1d chromedriver + 5995805
+18  chromedriver                        0x000000010605f5c1 chromedriver + 6071745
+19  libsystem_pthread.dylib             0x00007ff80cfaae05 _pthread_start + 115
+20  libsystem_pthread.dylib             0x00007ff80cfa6857 thread_start + 15
+
+2025-10-17 14:16:47,430 - DhanFullAuto - INFO - 📸 Error screenshot saved: login_error_screenshot.png
+2025-10-17 14:16:47,578 - DhanFullAuto - INFO - 🧹 Browser cleanup completed
+2025-10-17 14:16:47,585 - DhanFullAuto - ERROR - ❌ Full auto token generation failed: Failed to extract tokenId from automated login
+2025-10-17 14:16:47,585 - DhanFullAuto - ERROR - ❌ Initial full automation test failed

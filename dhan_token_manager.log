@@ -1,0 +1,183 @@
+2025-10-16 19:41:51,490 - DhanTokenManager - INFO - 🔍 Validating configuration...
+2025-10-16 19:41:51,490 - DhanTokenManager - ERROR - ❌ Configuration validation failed:
+2025-10-16 19:41:51,490 - DhanTokenManager - ERROR -    - CLIENT_ID is not configured
+2025-10-16 19:41:51,490 - DhanTokenManager - ERROR -    - ACCESS_TOKEN is not configured
+2025-10-16 19:41:51,490 - DhanTokenManager - ERROR - 
+📋 To fix configuration:
+2025-10-16 19:41:51,490 - DhanTokenManager - ERROR - 1. Go to web.dhan.co
+2025-10-16 19:41:51,491 - DhanTokenManager - ERROR - 2. Login and navigate to Profile > DhanHQ Trading APIs
+2025-10-16 19:41:51,491 - DhanTokenManager - ERROR - 3. Generate a new Access Token (24 hours)
+2025-10-16 19:41:51,491 - DhanTokenManager - ERROR - 4. Copy your Client ID and Access Token
+2025-10-16 19:41:51,491 - DhanTokenManager - ERROR - 5. Replace the placeholder values in this script or set environment variables
+2025-10-16 19:43:06,104 - DhanTokenManager - INFO - 🔍 Validating configuration...
+2025-10-16 19:43:06,105 - DhanTokenManager - INFO - ✅ Configuration validation passed
+2025-10-16 19:43:06,105 - DhanTokenManager - INFO - 🚀 Dhan Token Manager initialized
+2025-10-16 19:43:06,105 - DhanTokenManager - INFO - 🔧 Dhan API Client initialized with token management
+2025-10-16 19:43:06,105 - DhanTokenManager - INFO - 🧪 Testing initial API connection...
+2025-10-16 19:43:06,312 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-16 19:43:06,317 - DhanTokenManager - INFO - ✅ Token valid for 20:22:53.682817 (20.38 hours)
+2025-10-16 19:43:06,454 - DhanTokenManager - INFO - ✅ Connected successfully for client: 1108817615
+2025-10-16 19:43:06,604 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-16 19:43:06,609 - DhanTokenManager - INFO - 🎯 Token monitoring started (checking every 120 minutes)
+2025-10-16 19:43:06,609 - DhanTokenManager - INFO - ✅ Background token monitoring started successfully
+2025-10-16 19:43:06,609 - DhanTokenManager - INFO - 🔍 Starting token refresh check...
+2025-10-16 19:43:06,610 - DhanTokenManager - INFO - 🎯 System Status:
+2025-10-16 19:43:06,612 - DhanTokenManager - INFO -    ✅ Token monitoring: ACTIVE
+2025-10-16 19:43:06,612 - DhanTokenManager - INFO -    ⏰ Check interval: 120 minutes
+2025-10-16 19:43:06,613 - DhanTokenManager - INFO -    🔄 Refresh threshold: 2 hours
+2025-10-16 19:43:06,614 - DhanTokenManager - INFO -    📝 Logs: dhan_token_manager.log
+2025-10-16 19:43:06,614 - DhanTokenManager - INFO - 🚀 Dhan Token Manager is now running continuously...
+2025-10-16 19:43:06,615 - DhanTokenManager - INFO -    Press Ctrl+C to stop
+2025-10-16 19:43:06,728 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-16 19:43:06,732 - DhanTokenManager - INFO - ✅ Token valid for 20:22:53.267774 (20.38 hours)
+2025-10-16 19:43:06,732 - DhanTokenManager - INFO - 📊 Token status: Valid for 20:22:53.267774
+2025-10-16 19:43:06,732 - DhanTokenManager - INFO - ✅ Token is healthy - no refresh needed
+2025-10-16 19:44:48,834 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-16 19:44:48,837 - DhanTokenManager - ERROR - ❌ Error in main loop: 'bool' object is not callable
+2025-10-16 19:44:49,084 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-16 19:44:49,084 - DhanTokenManager - ERROR - ❌ Fatal error: 'bool' object is not callable
+2025-10-16 19:44:49,084 - DhanTokenManager - INFO - 👋 Dhan Token Manager shutting down...
+2025-10-16 19:45:48,400 - DhanTokenManager - INFO - 🔍 Validating configuration...
+2025-10-16 19:45:48,401 - DhanTokenManager - INFO - ✅ Configuration validation passed
+2025-10-16 19:45:48,401 - DhanTokenManager - INFO - 🚀 Dhan Token Manager initialized
+2025-10-16 19:45:48,401 - DhanTokenManager - INFO - 🔧 Dhan API Client initialized with token management
+2025-10-16 19:45:48,401 - DhanTokenManager - INFO - 🧪 Testing initial API connection...
+2025-10-16 19:45:48,633 - DhanTokenManager - ERROR - ❌ Token validation failed: 401 - {"errorType":"Invalid_Authentication","errorCode":"DH-901","errorMessage":"Client ID or user generated access token is invalid or expired."}
+2025-10-16 19:45:48,638 - DhanTokenManager - INFO - 🔄 Token check before API call: Token is invalid: HTTP 401: {"errorType":"Invalid_Authentication","errorCode":"DH-901","errorMessage":"Client ID or user generated access token is invalid or expired."}
+2025-10-16 19:45:48,638 - DhanTokenManager - INFO - 🔍 Starting token refresh check...
+2025-10-16 19:45:48,761 - DhanTokenManager - ERROR - ❌ Token validation failed: 401 - {"errorType":"Invalid_Authentication","errorCode":"DH-901","errorMessage":"Client ID or user generated access token is invalid or expired."}
+2025-10-16 19:45:48,763 - DhanTokenManager - INFO - 📊 Token status: Token is invalid: HTTP 401: {"errorType":"Invalid_Authentication","errorCode":"DH-901","errorMessage":"Client ID or user generated access token is invalid or expired."}
+2025-10-16 19:45:48,763 - DhanTokenManager - INFO - 🔄 Token needs refresh - initiating refresh process
+2025-10-16 19:45:48,763 - DhanTokenManager - INFO - 🔄 Attempting to refresh token...
+2025-10-16 19:45:48,873 - DhanTokenManager - ERROR - ❌ Token refresh failed: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-16 19:45:48,877 - DhanTokenManager - ERROR - ❌ Token refresh failed: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-16 19:45:48,877 - DhanTokenManager - CRITICAL - 🚨 TOKEN REFRESH FAILURE ALERT: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-16 19:45:48,877 - DhanTokenManager - CRITICAL - 🚨 MANUAL INTERVENTION MAY BE REQUIRED
+2025-10-16 19:45:48,878 - DhanTokenManager - ERROR - ❌ Fatal error: Could not ensure valid token for API request
+2025-10-16 19:45:48,878 - DhanTokenManager - INFO - 👋 Dhan Token Manager shutting down...
+2025-10-16 19:56:04,800 - DhanTokenManager - INFO - 🔍 Validating configuration...
+2025-10-16 19:56:04,801 - DhanTokenManager - INFO - ✅ Configuration validation passed
+2025-10-16 19:56:04,801 - DhanTokenManager - INFO - 🚀 Dhan Token Manager initialized
+2025-10-16 19:56:04,801 - DhanTokenManager - INFO - 🔧 Dhan API Client initialized with token management
+2025-10-16 19:56:04,801 - DhanTokenManager - INFO - 🧪 Testing initial API connection...
+2025-10-16 19:56:04,960 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-16 19:56:04,968 - DhanTokenManager - INFO - ✅ Token valid for 20:09:55.031724 (20.17 hours)
+2025-10-16 19:56:05,079 - DhanTokenManager - INFO - ✅ Connected successfully for client: 1108817615
+2025-10-16 19:56:05,194 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-16 19:56:05,198 - DhanTokenManager - INFO - 🎯 Token monitoring started (checking every 120 minutes)
+2025-10-16 19:56:05,198 - DhanTokenManager - INFO - ✅ Background token monitoring started successfully
+2025-10-16 19:56:05,198 - DhanTokenManager - INFO - 🔍 Starting token refresh check...
+2025-10-16 19:56:05,199 - DhanTokenManager - INFO - 🎯 System Status:
+2025-10-16 19:56:05,200 - DhanTokenManager - INFO -    ✅ Token monitoring: ACTIVE
+2025-10-16 19:56:05,201 - DhanTokenManager - INFO -    ⏰ Check interval: 120 minutes
+2025-10-16 19:56:05,201 - DhanTokenManager - INFO -    🔄 Refresh threshold: 2 hours
+2025-10-16 19:56:05,201 - DhanTokenManager - INFO -    📝 Logs: dhan_token_manager.log
+2025-10-16 19:56:05,202 - DhanTokenManager - INFO - 🚀 Dhan Token Manager is now running continuously...
+2025-10-16 19:56:05,202 - DhanTokenManager - INFO -    Press Ctrl+C to stop
+2025-10-16 19:56:05,309 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-16 19:56:05,311 - DhanTokenManager - INFO - ✅ Token valid for 20:09:54.688387 (20.17 hours)
+2025-10-16 19:56:05,311 - DhanTokenManager - INFO - 📊 Token status: Valid for 20:09:54.688387
+2025-10-16 19:56:05,311 - DhanTokenManager - INFO - ✅ Token is healthy - no refresh needed
+2025-10-16 20:02:14,570 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-16 20:02:14,580 - DhanTokenManager - ERROR - ❌ Error in main loop: 'bool' object is not callable
+2025-10-16 20:02:14,800 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-16 20:02:14,802 - DhanTokenManager - ERROR - ❌ Fatal error: 'bool' object is not callable
+2025-10-16 20:02:14,802 - DhanTokenManager - INFO - 👋 Dhan Token Manager shutting down...
+2025-10-16 20:02:32,093 - DhanTokenManager - INFO - 🔍 Validating configuration...
+2025-10-16 20:02:32,093 - DhanTokenManager - INFO - ✅ Configuration validation passed
+2025-10-16 20:02:32,094 - DhanTokenManager - INFO - 🚀 Dhan Token Manager initialized
+2025-10-16 20:02:32,094 - DhanTokenManager - INFO - 🔧 Dhan API Client initialized with token management
+2025-10-16 20:02:32,094 - DhanTokenManager - INFO - 🧪 Testing initial API connection...
+2025-10-16 20:02:32,247 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-16 20:02:32,257 - DhanTokenManager - INFO - ✅ Token valid for 20:03:27.742725 (20.06 hours)
+2025-10-16 20:02:32,403 - DhanTokenManager - INFO - ✅ Connected successfully for client: 1108817615
+2025-10-16 20:02:32,529 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-16 20:02:32,531 - DhanTokenManager - INFO - 🎯 Token monitoring started (checking every 120 minutes)
+2025-10-16 20:02:32,531 - DhanTokenManager - INFO - 🔍 Starting token refresh check...
+2025-10-16 20:02:32,532 - DhanTokenManager - INFO - ✅ Background token monitoring started successfully
+2025-10-16 20:02:32,532 - DhanTokenManager - INFO - 🎯 System Status:
+2025-10-16 20:02:32,532 - DhanTokenManager - INFO -    ✅ Token monitoring: ACTIVE
+2025-10-16 20:02:32,532 - DhanTokenManager - INFO -    ⏰ Check interval: 120 minutes
+2025-10-16 20:02:32,533 - DhanTokenManager - INFO -    🔄 Refresh threshold: 2 hours
+2025-10-16 20:02:32,533 - DhanTokenManager - INFO -    📝 Logs: dhan_token_manager.log
+2025-10-16 20:02:32,533 - DhanTokenManager - INFO - 🚀 Dhan Token Manager is now running continuously...
+2025-10-16 20:02:32,533 - DhanTokenManager - INFO -    Press Ctrl+C to stop
+2025-10-16 20:02:32,623 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-16 20:02:32,627 - DhanTokenManager - INFO - ✅ Token valid for 20:03:27.372702 (20.06 hours)
+2025-10-16 20:02:32,627 - DhanTokenManager - INFO - 📊 Token status: Valid for 20:03:27.372702
+2025-10-16 20:02:32,627 - DhanTokenManager - INFO - ✅ Token is healthy - no refresh needed
+2025-10-16 20:10:00,814 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-16 20:10:00,819 - DhanTokenManager - ERROR - ❌ Error in main loop: 'bool' object is not callable
+2025-10-16 20:10:01,126 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-16 20:10:01,126 - DhanTokenManager - ERROR - ❌ Fatal error: 'bool' object is not callable
+2025-10-16 20:10:01,126 - DhanTokenManager - INFO - 👋 Dhan Token Manager shutting down...
+2025-10-17 14:14:28,125 - DhanTokenManager - INFO - 🔍 Validating configuration...
+2025-10-17 14:14:28,125 - DhanTokenManager - INFO - ✅ Configuration validation passed
+2025-10-17 14:14:28,125 - DhanTokenManager - INFO - 🚀 Dhan Token Manager initialized
+2025-10-17 14:14:28,125 - DhanTokenManager - INFO - 🔧 Dhan API Client initialized with token management
+2025-10-17 14:14:28,125 - DhanTokenManager - INFO - 🧪 Testing initial API connection...
+2025-10-17 14:14:28,882 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-17 14:14:28,886 - DhanTokenManager - INFO - ✅ Token valid for 1:51:31.113848 (1.86 hours)
+2025-10-17 14:14:29,193 - DhanTokenManager - INFO - ✅ Connected successfully for client: 1108817615
+2025-10-17 14:14:29,588 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-17 14:14:29,591 - DhanTokenManager - INFO - 🎯 Token monitoring started (checking every 120 minutes)
+2025-10-17 14:14:29,591 - DhanTokenManager - INFO - ✅ Background token monitoring started successfully
+2025-10-17 14:14:29,591 - DhanTokenManager - INFO - 🔍 Starting token refresh check...
+2025-10-17 14:14:29,591 - DhanTokenManager - INFO - 🎯 System Status:
+2025-10-17 14:14:29,592 - DhanTokenManager - INFO -    ✅ Token monitoring: ACTIVE
+2025-10-17 14:14:29,592 - DhanTokenManager - INFO -    ⏰ Check interval: 120 minutes
+2025-10-17 14:14:29,593 - DhanTokenManager - INFO -    🔄 Refresh threshold: 2 hours
+2025-10-17 14:14:29,594 - DhanTokenManager - INFO -    📝 Logs: dhan_token_manager.log
+2025-10-17 14:14:29,595 - DhanTokenManager - INFO - 🚀 Dhan Token Manager is now running continuously...
+2025-10-17 14:14:29,595 - DhanTokenManager - INFO -    Press Ctrl+C to stop
+2025-10-17 14:14:29,904 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-17 14:14:29,907 - DhanTokenManager - WARNING - ⚠️ Token expiring in 1:51:30.092128 (1.86 hours)
+2025-10-17 14:14:29,908 - DhanTokenManager - INFO - 📊 Token status: Expires in 1:51:30.092128
+2025-10-17 14:14:29,908 - DhanTokenManager - INFO - 🔄 Token needs refresh - initiating refresh process
+2025-10-17 14:14:29,908 - DhanTokenManager - INFO - 🔄 Attempting to refresh token...
+2025-10-17 14:14:30,250 - DhanTokenManager - ERROR - ❌ Token refresh failed: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-17 14:14:30,258 - DhanTokenManager - ERROR - ❌ Token refresh failed: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-17 14:14:30,258 - DhanTokenManager - CRITICAL - 🚨 TOKEN REFRESH FAILURE ALERT: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-17 14:14:30,258 - DhanTokenManager - CRITICAL - 🚨 MANUAL INTERVENTION MAY BE REQUIRED
+2025-10-17 14:14:30,259 - DhanTokenManager - ERROR - ❌ Token refresh check failed
+2025-10-17 14:17:15,127 - DhanTokenManager - INFO - 🔍 Validating configuration...
+2025-10-17 14:17:15,127 - DhanTokenManager - INFO - ✅ Configuration validation passed
+2025-10-17 14:17:15,128 - DhanTokenManager - INFO - 🚀 Dhan Token Manager initialized
+2025-10-17 14:17:15,128 - DhanTokenManager - INFO - 🔧 Dhan API Client initialized with token management
+2025-10-17 14:17:15,128 - DhanTokenManager - INFO - 🧪 Testing initial API connection...
+2025-10-17 14:17:15,692 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-17 14:17:15,700 - DhanTokenManager - INFO - ✅ Token valid for 1:48:44.300004 (1.81 hours)
+2025-10-17 14:17:16,112 - DhanTokenManager - INFO - ✅ Connected successfully for client: 1108817615
+2025-10-17 14:17:16,420 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-17 14:17:16,425 - DhanTokenManager - INFO - 🎯 Token monitoring started (checking every 120 minutes)
+2025-10-17 14:17:16,425 - DhanTokenManager - INFO - ✅ Background token monitoring started successfully
+2025-10-17 14:17:16,425 - DhanTokenManager - INFO - 🔍 Starting token refresh check...
+2025-10-17 14:17:16,426 - DhanTokenManager - INFO - 🎯 System Status:
+2025-10-17 14:17:16,427 - DhanTokenManager - INFO -    ✅ Token monitoring: ACTIVE
+2025-10-17 14:17:16,428 - DhanTokenManager - INFO -    ⏰ Check interval: 120 minutes
+2025-10-17 14:17:16,428 - DhanTokenManager - INFO -    🔄 Refresh threshold: 2 hours
+2025-10-17 14:17:16,429 - DhanTokenManager - INFO -    📝 Logs: dhan_token_manager.log
+2025-10-17 14:17:16,430 - DhanTokenManager - INFO - 🚀 Dhan Token Manager is now running continuously...
+2025-10-17 14:17:16,430 - DhanTokenManager - INFO -    Press Ctrl+C to stop
+2025-10-17 14:17:16,709 - DhanTokenManager - INFO - ✅ Token valid until: 17/10/2025 16:06
+2025-10-17 14:17:16,713 - DhanTokenManager - WARNING - ⚠️ Token expiring in 1:48:43.286206 (1.81 hours)
+2025-10-17 14:17:16,714 - DhanTokenManager - INFO - 📊 Token status: Expires in 1:48:43.286206
+2025-10-17 14:17:16,714 - DhanTokenManager - INFO - 🔄 Token needs refresh - initiating refresh process
+2025-10-17 14:17:16,714 - DhanTokenManager - INFO - 🔄 Attempting to refresh token...
+2025-10-17 14:17:17,046 - DhanTokenManager - ERROR - ❌ Token refresh failed: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-17 14:17:17,050 - DhanTokenManager - ERROR - ❌ Token refresh failed: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-17 14:17:17,050 - DhanTokenManager - CRITICAL - 🚨 TOKEN REFRESH FAILURE ALERT: HTTP 400: {"errorType":"Input_Exception","errorCode":"DH-905","errorMessage":"Missing required fields, bad values for parameters etc."}
+2025-10-17 14:17:17,050 - DhanTokenManager - CRITICAL - 🚨 MANUAL INTERVENTION MAY BE REQUIRED
+2025-10-17 14:17:17,051 - DhanTokenManager - ERROR - ❌ Token refresh check failed
+2025-10-17 14:18:03,157 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-17 14:18:03,170 - DhanTokenManager - ERROR - ❌ Error in main loop: 'bool' object is not callable
+2025-10-17 14:18:03,428 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-17 14:18:03,428 - DhanTokenManager - ERROR - ❌ Fatal error: 'bool' object is not callable
+2025-10-17 14:18:03,429 - DhanTokenManager - INFO - 👋 Dhan Token Manager shutting down...
+2025-10-19 02:43:53,449 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-19 02:43:53,490 - DhanTokenManager - ERROR - ❌ Error in main loop: 'bool' object is not callable
+2025-10-19 02:48:09,484 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-19 02:48:09,501 - DhanTokenManager - ERROR - ❌ Error in main loop: 'bool' object is not callable
+2025-10-19 02:48:09,790 - DhanTokenManager - INFO - 🛑 Received signal 2, shutting down gracefully...
+2025-10-19 02:48:09,791 - DhanTokenManager - ERROR - ❌ Fatal error: 'bool' object is not callable
+2025-10-19 02:48:09,793 - DhanTokenManager - INFO - 👋 Dhan Token Manager shutting down...
